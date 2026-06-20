@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard | Masarat</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="https://i.ibb.co.com/d4sn3y7Y/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="admin-body">
+
+<div class="admin-shell">
+
+  <!-- ============================== SIDEBAR ============================== -->
+  <aside class="admin-sidebar" id="adminSidebar">
+    <a href="../index.html" class="brand">
+      <img src="https://i.ibb.co.com/d4sn3y7Y/logo.png" alt="Masarat logo" style="height:38px;" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'brand-fallback',textContent:'م'}))">
+      <span class="brand-name">Masarat<span style="display:block; font-size:.68rem; font-weight:600;">Admin Panel</span></span>
+    </a>
+
+    <div class="admin-nav-label">Overview</div>
+    <nav class="admin-nav">
+      <a href="#" class="is-active"><i class="fa-solid fa-gauge-high"></i> Dashboard</a>
+      <a href="#donations"><i class="fa-solid fa-hand-holding-dollar"></i> Donations</a>
+      <a href="#"><i class="fa-solid fa-bullhorn"></i> Campaigns</a>
+      <a href="#"><i class="fa-solid fa-users"></i> Donors</a>
+    </nav>
+
+    <div class="admin-nav-label">Projects</div>
+    <nav class="admin-nav">
+      <a href="#projects"><i class="fa-solid fa-road"></i> All Projects</a>
+      <a href="#"><i class="fa-solid fa-circle-plus"></i> Add New Project</a>
+      <a href="#"><i class="fa-solid fa-images"></i> Media Library</a>
+    </nav>
+
+    <div class="admin-nav-label">Organization</div>
+    <nav class="admin-nav">
+      <a href="#"><i class="fa-solid fa-file-invoice"></i> Reports &amp; Audits</a>
+      <a href="#"><i class="fa-solid fa-pen-to-square"></i> Site Content</a>
+      <a href="#"><i class="fa-solid fa-user-shield"></i> Users &amp; Permissions</a>
+      <a href="#"><i class="fa-solid fa-gear"></i> Settings</a>
+    </nav>
+
+    <div class="admin-nav-label">Account</div>
+    <nav class="admin-nav">
+      <a href="../index.html"><i class="fa-solid fa-arrow-up-right-from-square"></i> View live site</a>
+      <a href="#"><i class="fa-solid fa-right-from-bracket"></i> Log out</a>
+    </nav>
+  </aside>
+
+  <!-- ============================== MAIN ============================== -->
+  <div class="admin-main">
+    <header class="admin-topbar">
+      <div style="display:flex; align-items:center; gap:14px;">
+        <button class="admin-sidebar-toggle admin-btn" id="sidebarToggle" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+        <div class="admin-search">
+          <i class="fa-solid fa-magnifying-glass" style="color:var(--ink-faint);"></i>
+          <input type="text" placeholder="Search donors, projects, donations…">
+        </div>
+      </div>
+      <div style="display:flex; align-items:center; gap:16px;">
+        <button class="admin-btn" type="button"><i class="fa-regular fa-bell"></i></button>
+        <button class="admin-btn primary" type="button"><i class="fa-solid fa-arrow-down-to-line"></i> Export report</button>
+        <div style="display:flex; align-items:center; gap:10px;">
+          <img src="https://i.pravatar.cc/80?img=12" alt="" style="width:38px; height:38px; border-radius:50%;">
+          <div style="font-size:.84rem; line-height:1.2;"><b>Layla Haddad</b><br><span style="color:var(--ink-soft);">Admin</span></div>
+        </div>
+      </div>
+    </header>
+
+    <div class="admin-content">
+
+      <div class="admin-panel" style="margin-bottom:24px; display:flex; gap:14px; align-items:center; background:#FBF3DD; border-color:#F0E0AE;">
+        <i class="fa-solid fa-circle-info" style="color:var(--gold-dark); font-size:1.2rem;"></i>
+        <p style="font-size:.88rem; color:var(--ink-soft); margin:0;">This is a demo dashboard with sample data for presentation purposes. Connect it to your donation database and payment provider API to display live figures.</p>
+      </div>
+
+      <!-- KPI cards -->
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-top">
+            <div class="kpi-icon" style="background:#E6F4EC; color:var(--green-deep);"><i class="fa-solid fa-sack-dollar"></i></div>
+            <span class="kpi-trend up"><i class="fa-solid fa-arrow-trend-up"></i> 12.4%</span>
+          </div>
+          <b>$2,418,640</b>
+          <span>Total donations (all-time)</span>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-top">
+            <div class="kpi-icon" style="background:#FBF1DB; color:var(--gold-dark);"><i class="fa-solid fa-bullhorn"></i></div>
+            <span class="kpi-trend up"><i class="fa-solid fa-arrow-trend-up"></i> 2</span>
+          </div>
+          <b>8</b>
+          <span>Active campaigns</span>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-top">
+            <div class="kpi-icon" style="background:#E8F0FE; color:#2457C5;"><i class="fa-solid fa-users"></i></div>
+            <span class="kpi-trend up"><i class="fa-solid fa-arrow-trend-up"></i> 3.1%</span>
+          </div>
+          <b>9,842</b>
+          <span>Total donors</span>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-top">
+            <div class="kpi-icon" style="background:#FBEAE8; color:#B23A2C;"><i class="fa-solid fa-road"></i></div>
+            <span class="kpi-trend down"><i class="fa-solid fa-arrow-trend-down"></i> 1</span>
+          </div>
+          <b>47</b>
+          <span>Roads funded to date</span>
+        </div>
+      </div>
+
+      <!-- Trend + allocation -->
+      <div class="admin-grid-2">
+        <div class="admin-panel" id="donations">
+          <div class="admin-panel-head">
+            <h3>Donations trend — last 12 months</h3>
+            <select class="admin-btn" style="font-family:inherit;"><option>2026</option><option>2025</option></select>
+          </div>
+          <canvas id="donationsTrendChart" height="120"></canvas>
+        </div>
+        <div class="admin-panel">
+          <div class="admin-panel-head"><h3>Fund allocation</h3></div>
+          <canvas id="adminAllocChart" height="180"></canvas>
+        </div>
+      </div>
+
+      <!-- Recent donations table -->
+      <div class="admin-panel" style="margin-bottom:24px;">
+        <div class="admin-panel-head">
+          <h3>Recent donations</h3>
+          <button class="admin-btn" type="button">View all <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+        <div style="overflow-x:auto;">
+        <table class="admin-table">
+          <thead><tr><th>Donor</th><th>Project</th><th>Amount</th><th>Method</th><th>Date</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>Sarah Mitchell</td><td>Eastern Region Connector</td><td>$250.00</td><td>Visa •• 4421</td><td>Jun 19, 2026</td><td><span class="pill green">Completed</span></td></tr>
+            <tr><td>Omar Al-Fares</td><td>Northern Highlands Road</td><td>$1,000.00</td><td>Apple Pay</td><td>Jun 19, 2026</td><td><span class="pill green">Completed</span></td></tr>
+            <tr><td>Jordan Lee</td><td>Any project</td><td>$50.00 / mo</td><td>Mastercard •• 1187</td><td>Jun 18, 2026</td><td><span class="pill gold">Recurring</span></td></tr>
+            <tr><td>Fatima Noor</td><td>Al-Amal Street Paving</td><td>$120.00</td><td>Google Pay</td><td>Jun 18, 2026</td><td><span class="pill green">Completed</span></td></tr>
+            <tr><td>Marcus Webb</td><td>Eastern Region Connector</td><td>$75.00</td><td>Visa •• 9023</td><td>Jun 17, 2026</td><td><span class="pill gray">Refunded</span></td></tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
+
+      <!-- Project management table -->
+      <div class="admin-panel" id="projects">
+        <div class="admin-panel-head">
+          <h3>Project management</h3>
+          <button class="admin-btn primary" type="button"><i class="fa-solid fa-circle-plus"></i> New project</button>
+        </div>
+        <div style="overflow-x:auto;">
+        <table class="admin-table">
+          <thead><tr><th>Project</th><th>Location</th><th style="min-width:180px;">Funding progress</th><th>Raised / Goal</th><th>Status</th><th>Actions</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>Eastern Region Connector</td><td>Eastern Region, 42km</td>
+              <td>
+                <div class="road-meter is-slim admin-meter" data-fill="72" style="--pct:72%;">
+                  <div class="road-meter-track"><div class="road-meter-fill"></div></div>
+                </div>
+              </td>
+              <td>$129,600 / $180,000</td>
+              <td><span class="pill gold">Active</span></td>
+              <td><button class="admin-btn" type="button">Edit</button></td>
+            </tr>
+            <tr>
+              <td>Northern Highlands Road</td><td>Northern Highlands, 18km</td>
+              <td>
+                <div class="road-meter is-slim admin-meter" data-fill="100" style="--pct:100%;">
+                  <div class="road-meter-track"><div class="road-meter-fill"></div></div>
+                </div>
+              </td>
+              <td>$95,000 / $95,000</td>
+              <td><span class="pill green">Funded</span></td>
+              <td><button class="admin-btn" type="button">Edit</button></td>
+            </tr>
+            <tr>
+              <td>Al-Amal Street Paving</td><td>Al-Amal District, 6 streets</td>
+              <td>
+                <div class="road-meter is-slim admin-meter" data-fill="34" style="--pct:34%;">
+                  <div class="road-meter-track"><div class="road-meter-fill"></div></div>
+                </div>
+              </td>
+              <td>$21,760 / $64,000</td>
+              <td><span class="pill gold">Active</span></td>
+              <td><button class="admin-btn" type="button">Edit</button></td>
+            </tr>
+            <tr>
+              <td>Riverside School Access Road</td><td>Riverside Valley, 9km</td>
+              <td>
+                <div class="road-meter is-slim admin-meter" data-fill="8" style="--pct:8%;">
+                  <div class="road-meter-track"><div class="road-meter-fill"></div></div>
+                </div>
+              </td>
+              <td>$6,400 / $80,000</td>
+              <td><span class="pill gray">Planning</span></td>
+              <td><button class="admin-btn" type="button">Edit</button></td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<script src="../js/script.js"></script>
+</body>
+</html>
